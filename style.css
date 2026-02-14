@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #f7b1d3, #e0c3fc);
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+}
+
+section {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+input,
+textarea,
+select,
+button {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+button {
+  background: #d3477a;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+.event-card {
+  background: #f1f3f6;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+  position: relative;
+}
+
+.event-card.interested {
+  border-left: 5px solid green;
+}
+
+.event-card button {
+  width: auto;
+  margin-right: 5px;
+}
+
+.delete {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: crimson;
+}
+
+.empty {
+  color: gray;
+  font-style: italic;
+}
+
+.demo {
+  margin-top: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+}
